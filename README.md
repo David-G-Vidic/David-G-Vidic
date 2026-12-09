@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @David-G-Vidic
-- 👀 I’m interested in Software Dev, Performance Testing, Web Dev, and technology as a whole
+- 👀 I’m interested in Software Dev, Testing, Web Dev, and technology as a whole
 - 🌱 Computer Science Graduate
 - 📫 contact: davidgvidic@gmail.com
 - LinkedIn: https://www.linkedin.com/in/david-vidic-4838291b7/ 
